@@ -1,0 +1,13 @@
+{
+  "id": "contacts",
+  "apiVersion": 1,
+  "name": "Contacts & Network",
+  "description": "Local-first recruiter, hiring manager, and referral CRM stored in data/contacts.tsv",
+  "version": "0.1.0",
+  "humanInTheLoop": true,
+  "hooks": ["ingest", "export"],
+  "requiredEnv": [],
+  "allowedHosts": [],
+  "entry": "index.mjs",
+  "skill": "skill.md"
+}
