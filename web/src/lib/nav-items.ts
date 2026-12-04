@@ -1,4 +1,4 @@
-import { LayoutDashboard, Compass, ListChecks, Send, Radar, BarChart3, FileText, Files, Settings, CalendarClock, FolderOpen } from "lucide-react";
+import { LayoutDashboard, Compass, ListChecks, Send, Radar, BarChart3, FileText, Files, Settings, CalendarClock, FolderOpen, Building2, GraduationCap, FolderGit2, BookOpen, Blocks, Activity } from "lucide-react";
 import type { ComponentType, SVGProps } from "react";
 
 // Single source of truth for the app's primary destinations — shared by the
@@ -17,11 +17,17 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/pipeline", label: "Pipeline", icon: ListChecks },
   { href: "/followups", label: "Follow-ups", icon: Send },
   { href: "/portals", label: "Portals", icon: Radar },
+  { href: "/companies", label: "Companies", icon: Building2 },
   { href: "/analytics", label: "Analytics", icon: BarChart3 },
+  { href: "/upskill", label: "Upskilling", icon: GraduationCap },
+  { href: "/projects", label: "Projects", icon: FolderGit2 },
+  { href: "/training", label: "Training", icon: BookOpen },
   { href: "/cv", label: "CV", icon: FileText },
   { href: "/workspace", label: "New application", icon: FileText, chip: "Easy" },
   { href: "/documents", label: "Documents", icon: Files },
   { href: "/output", label: "Preparation", icon: FolderOpen },
+  { href: "/plugins", label: "Plugins", icon: Blocks },
+  { href: "/diagnostics", label: "Diagnostics", icon: Activity },
   { href: "/config", label: "Config", icon: Settings },
 ];
 
